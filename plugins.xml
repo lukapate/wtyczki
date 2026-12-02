@@ -55,19 +55,4 @@
     <download_url>https://github.com/anseeconsulting/wtyczki/blob/main/bdot_downloader.zip?raw=true</download_url>
   </pyqgis_plugin>
 
-    <pyqgis_plugin name="Projekt Startowy Ansee" version="2.0.0">
-        <description><![CDATA[Wczytywanie grup warstw (.qlr) z wyszukiwarką opisów oraz generowanie projektu startowego.]]></description>
-        <about><![CDATA[Wtyczka pozwala na szybkie dodawanie grup warstw do otwartego projektu QGIS, przeszukiwanie zawartości grup po opisach oraz generowanie nowego projektu zbiorczego.]]></about>
-        <version>2.0.0</version>
-        <qgis_minimum_version>3.28</qgis_minimum_version>
-        <qgis_maximum_version>4.99</qgis_maximum_version>
-        <homepage>https://github.com/anseeconsulting/wtyczki</homepage>
-        <file_name>projekt_startowy_ansee.zip</file_name>
-        <icon>https://raw.githubusercontent.com/anseeconsulting/wtyczki/main/logo.png</icon>
-        <author_name>Ansee Consulting</author_name>
-        <download_url>https://raw.githubusercontent.com/anseeconsulting/wtyczki/main/projekt_startowy_ansee.zip</download_url>
-        <experimental>False</experimental>
-        <deprecated>False</deprecated>
-    </pyqgis_plugin>
-
 </plugins>
